@@ -26,7 +26,7 @@
 | **Australis** | `Firefox 29–56` | **[WaveFox](https://github.com/QNetITQ/WaveFox)** | QNetITQ |
 | **Photon** | `Firefox 57–88` | **[zapsCoolPhotonTheme](https://github.com/zapSNH/zapsCoolPhotonTheme)** | zapSNH |
 | **Proton (Lepton)** | `Firefox 89–157` | **[Firefox-UI-Fix (Lepton v8.7.6)](https://github.com/black7375/Firefox-UI-Fix/releases/download/v8.7.6/Lepton.zip)** | black7375 |
-| **Nova (2026)** | `Modern` | `about:config` → `browser.nova.enabled` | Mozilla (Built-in) |
+| **Nova (2026)** | `Modern` | `about:config` → `browser.nova.enabled` | Mozilla (Built-in) |It is already been turned to true you can't change it in Firefox 162.0 and newer!
 
 ---
 
