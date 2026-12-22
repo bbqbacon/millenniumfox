@@ -25,7 +25,7 @@
 | **Early Australis** | `Firefox 10–28` | *Unavailable* (`Echelon` no longer works on modern Firefox) | — |
 | **Australis** | `Firefox 29–56` | **[WaveFox](https://github.com/QNetITQ/WaveFox)** | QNetITQ |
 | **Photon** | `Firefox 57–88` | **[zapsCoolPhotonTheme](https://github.com/zapSNH/zapsCoolPhotonTheme)** | zapSNH |
-| **Proton (Lepton)** | `Firefox 89–157` | **[Firefox-UI-Fix (Lepton v8.7.6)](https://github.com/black7375/Firefox-UI-Fix/releases/download/v8.7.6/Lepton.zip)** | black7375 |
+| **Proton (Lepton)** | `Firefox 89–157` | **[Firefox-UI-Fix ](https://github.com/black7375/Firefox-UI-Fix)** | black7375 |
 | **Nova (2026)** | `Modern` | `about:config` → `browser.nova.enabled` | 
 The Nova theme now can't be disabled if you are on Firefox 162.0 and newer
 ---
@@ -95,9 +95,9 @@ The Nova theme now can't be disabled if you are on Firefox 162.0 and newer
   <tr>
     <td valign="top">
       <p><b>Firefox 89–157 (Proton)</b></p>
-      <p><b>Theme:</b> Firefox-UI-Fix (Lepton v8.7.6)<br>
+      <p><b>Theme:</b> Firefox-UI-Fix <br>
       <b>Author:</b> black7375</p>
-      <p><a href="https://github.com/black7375/Firefox-UI-Fix/releases/download/v8.7.6/Lepton.zip"><b>[ Download Lepton v8.7.6 &rarr; ]</b></a></p>
+      <p><a href="https://github.com/black7375/Firefox-UI-Fix"><b>[ Visit Repository &rarr; ]</b></a></p>
     </td>
     <td align="center" valign="middle"><img alt="Firefox 89-157 Lepton" src="https://github.com/user-attachments/assets/9016865f-8a47-4c67-a126-7c5779fe7cc4"></td>
   </tr>
