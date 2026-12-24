@@ -112,4 +112,4 @@ The Nova theme now can't be disabled if you are on Firefox 162.0 and newer
 </table>
 
 ---
-
+because of nova is built into firefox every single release so you don't need anything if you want the theme
