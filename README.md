@@ -28,7 +28,6 @@
 | **Proton (Lepton)** | `Firefox 89–157` | **[Firefox-UI-Fix ](https://github.com/black7375/Firefox-UI-Fix)** | black7375 |
 | **Nova (2026)** | `Modern` | `about:config` → `browser.nova.enabled` | Mozilla |
 
-(The Nova theme now can't be disabled if you are on Firefox 162.0 and newer)
 ---
 
 ## Theme Catalog
@@ -114,3 +113,4 @@
 
 ---
 because of nova is built into firefox every single release so you don't need anything if you want the theme
+(The Nova theme now can't be disabled if you are on Firefox 162.0 and newer)
