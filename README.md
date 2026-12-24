@@ -26,8 +26,9 @@
 | **Australis** | `Firefox 29–56` | **[WaveFox](https://github.com/QNetITQ/WaveFox)** | QNetITQ |
 | **Photon** | `Firefox 57–88` | **[zapsCoolPhotonTheme](https://github.com/zapSNH/zapsCoolPhotonTheme)** | zapSNH |
 | **Proton (Lepton)** | `Firefox 89–157` | **[Firefox-UI-Fix ](https://github.com/black7375/Firefox-UI-Fix)** | black7375 |
-| **Nova (2026)** | `Modern` | `about:config` → `browser.nova.enabled` | 
-The Nova theme now can't be disabled if you are on Firefox 162.0 and newer
+| **Nova (2026)** | `Modern` | `about:config` → `browser.nova.enabled` | Mozilla |
+
+(The Nova theme now can't be disabled if you are on Firefox 162.0 and newer)
 ---
 
 ## Theme Catalog
